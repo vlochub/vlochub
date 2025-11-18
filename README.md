@@ -1,5 +1,11 @@
 ## Hi there 👋
 
+👨🏽‍💻 Enterprise Infrastructure Management expert with 20 years of professional experience globally  
+🌱 I’m currently learning about Data Science & Analytics  
+🔭 I’m currently working on getting up to speed on Python and Github!  
+💬 Ask me about - improvind your golf game, I'm a low single digit HC  
+⚡ Fun fact: have moved to over 25 houses across my lifespan, ask me for tips on moving domestically or internationally!  
+
 <!--
 **vlochub/vlochub** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
